@@ -2509,9 +2509,9 @@ typer==0.27.2 \
 types-psutil==7.2.2.20260906 \
     --hash=sha256:93abf22cf9a62b915f724e433bde702995ac274865425fd4a76d1d9b5828da1a \
     --hash=sha256:db00baf7f96c3f63421c4d3d68d373923094a0dfddf13e922c5c5fbc42488159
-types-tqdm==4.70.0.20260906 \
-    --hash=sha256:6581dc996152a87d51ce2ea169169187ffc0a96dacdb8adbdef29cbee8c1e631 \
-    --hash=sha256:c3b88c694928515d601f73fa6646aa43adc0ef735bedbeebf0cc543f6a201ae8
+types-tqdm==4.70.0.20261122 \
+    --hash=sha256:a8e81a67368e5c03eb5e20dfbdd27162cfc0fcfbb0951a8a05357a895deeba74 \
+    --hash=sha256:f2c4ac5e043ee54d73cd1abc3f111dc7a2ab9ee717eb593b8e7330c326c3e61a
 typing-extensions==4.16.0 \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
     --hash=sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5
