@@ -22,13 +22,13 @@ updates:
         patterns:
           - "*"
         update-types:
-          - "version-update:semver-major"
+          - "major"
       minor-patch-updates:
         patterns:
           - "*"
         update-types:
-          - "version-update:semver-minor"
-          - "version-update:semver-patch"
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -44,10 +44,10 @@ updates:
         patterns:
           - "*"
         update-types:
-          - "version-update:semver-major"
+          - "major"
       minor-patch-updates:
         patterns:
           - "*"
         update-types:
-          - "version-update:semver-minor"
-          - "version-update:semver-patch"
+          - "minor"
+          - "patch"
